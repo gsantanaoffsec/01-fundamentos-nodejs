@@ -1,0 +1,19 @@
+{
+    "users": [
+        {
+            "id": "ea58a73b-a4c5-4a88-9c0f-7ac884e0fd6d",
+            "name": "John Doe",
+            "email": "johndoe@gmail.com"
+        },
+        {
+            "id": "4363c376-b810-430f-a3e3-bbc10b9ce3d4",
+            "name": "Gabriel",
+            "email": "gabriel.m@gmail.com"
+        },
+        {
+            "id": "abf04b4f-e5c8-46cf-b927-cd26e328d502",
+            "name": "Diogo Fernandes",
+            "email": "diogo.fernandes@gmail.com"
+        }
+    ]
+}
